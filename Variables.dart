@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 void main() {
   // Dynamic Variable
 
@@ -25,4 +27,13 @@ void main() {
   int? c = null;
   c = 56;
   print(c);
+
+  String name = "Jayavel";
+  print("My name is $name");
+
+  double dou = 3.5;
+  print(dou);
+
+  dynamic f = 45;
+  f = "Jayavel";
 }
