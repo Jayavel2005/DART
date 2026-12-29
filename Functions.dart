@@ -21,5 +21,17 @@
 
 // }
 void main() {
-  print(1.toString() + "12");
+  // print(1.toString() + "12");
+
+  // int add(int a, int b) => a + b;
+
+  // int sum = add(2, 3);
+  // print(sum);
+
+  Function greet(String name) {
+    return (name2) => print(name + " " + name2);
+  }
+
+  var g = greet("Jayavel");
+  g("vel");
 }
